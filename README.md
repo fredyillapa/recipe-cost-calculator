@@ -1,0 +1,1 @@
+This code caculates the portion cost of a meal, you need to add the price and quantity of each ingredient.

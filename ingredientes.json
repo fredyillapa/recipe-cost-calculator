@@ -1,0 +1,12 @@
+{
+    "supremas": {
+        "precio": 10500,
+        "cantidad": 1400,
+        "unidad": "g"
+    },
+    "carne_cerdo": {
+        "precio": 11500,
+        "cantidad": 1200,
+        "unidad": "g"
+    }
+}
