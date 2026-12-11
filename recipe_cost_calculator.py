@@ -55,6 +55,7 @@ class Receta():
 
 
 
+
 datos_ingredientes = cargar_json('ingredientes.json')
 datos_recetas = cargar_json('recetas.json')
 
@@ -71,5 +72,30 @@ for nombre, info in datos_recetas.items():
 
         recetas[nombre] = Receta(nombre, ingredientes_usados, info['porciones'])
 
-print(recetas["Pollo a la Mantequilla"].detail())
-.
+while True:
+    print('\n1. Ver resumen de las recetas')
+    print('2. Ver costos de la receta')
+    print('3. Salir')
+    opcion = input('Elige una opción: ').strip()
+
+    if opcion == '1':
+        for r in recetas.values():
+            print(r)
+
+    elif opcion == '2':
+        recipe_name = input('Nombre de la receta: ').strip()
+        if recipe_name in recetas:
+            print(recetas[recipe_name].detail())
+        else:
+            print('Esa receta no existe.')
+
+    elif opcion == '3':
+        print('Saliendo...')
+        break
+
+    else:
+        print('Opción inválida.')
+    
+
+
+
