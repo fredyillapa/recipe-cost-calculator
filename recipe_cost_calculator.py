@@ -72,3 +72,4 @@ for nombre, info in datos_recetas.items():
         recetas[nombre] = Receta(nombre, ingredientes_usados, info['porciones'])
 
 print(recetas["Pollo a la Mantequilla"].detail())
+.
