@@ -4,6 +4,10 @@ def cargar_json(ruta):
     with open(ruta, "r", encoding="utf-8") as archivo:
         return json.load(archivo)
 
+def guardar_json(ruta, datos):
+    with open(ruta, 'w', encoding='utf-8') as archivo1:
+        json.dump(datos, archivo1, indent=4)
+
 
 class Ingrediente():
     def __init__(self, nombre, precio, cantidad, unidad):
@@ -46,8 +50,8 @@ class Receta():
         out = f"{self.nombre} Ingredients".center(51, '-') + '\n'
         out += f"{'Nombre':<18} | {'Cantidad':>8} | {'Unidad':<6} | {'Costo':>10}\n"
         out += '-' * 51 + '\n'
+        costos = self.cost_per_ingredient()
         for ing, cant in self.ingredientes_usados.items():
-            costos = self.cost_per_ingredient()
             out += f"{ing.nombre:<18} | {cant:>8} | {ing.unidad:<6} | {costos[ing.nombre]:>10.2f}\n"
         out += '-' * 51 + '\n'
         out += f"Total Cost: ${self.total_cost():.2f} | Portion Cost: ${self.portion_cost():.2f}".center(51)
@@ -69,13 +73,13 @@ for nombre, info in datos_recetas.items():
     for ing_nombre, cantidad in info['ingredientes'].items():
         objeto_ing = ingredientes[ing_nombre]
         ingredientes_usados[objeto_ing] = cantidad
-
-        recetas[nombre] = Receta(nombre, ingredientes_usados, info['porciones'])
+    recetas[nombre] = Receta(nombre, ingredientes_usados, info['porciones'])
 
 while True:
     print('\n1. Ver resumen de las recetas')
     print('2. Ver costos de la receta')
-    print('3. Salir')
+    print('3. Actualizar precio de ingrediente')
+    print('4. Salir')
     opcion = input('Elige una opción: ').strip()
 
     if opcion == '1':
@@ -83,13 +87,39 @@ while True:
             print(r)
 
     elif opcion == '2':
-        recipe_name = input('Nombre de la receta: ').strip()
-        if recipe_name in recetas:
-            print(recetas[recipe_name].detail())
+        print('Recetas disponibles:', ', '.join(recetas.keys()))
+        recipe_name = input('Nombre de la receta: ').strip().lower()
+        encontrada = None
+        if recipe_name:
+            for nombre in recetas:
+                if recipe_name in nombre.lower():
+                    encontrada = recetas[nombre]
+                    break
+        if encontrada:
+            print(encontrada.detail())   
         else:
             print('Esa receta no existe.')
 
     elif opcion == '3':
+        ing_name = input('Nombre del ingrediente: ').strip().lower()
+        if ing_name in ingredientes:
+            try:
+                new_price = float(input('Precio nuevo: '))
+                if new_price <= 0:
+                    print('El precio debe ser mayor a 0')
+                    continue
+            except ValueError:
+                print('Precio Inválido.')
+                continue
+
+            ingredientes[ing_name].precio = new_price
+            datos_ingredientes[ing_name]['precio'] = new_price
+            guardar_json('ingredientes.json', datos_ingredientes)
+            print('Precio del ingrediente actualizado')
+        else:
+            print('Este ingrediente no existe')
+
+    elif opcion == '4':
         print('Saliendo...')
         break
 
