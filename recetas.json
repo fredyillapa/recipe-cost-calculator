@@ -1,0 +1,38 @@
+{
+    "Mongolian Beef": {
+        "porciones": 10,
+        "ingredientes": {
+            "carne_cerdo": 1400,
+            "maicena": 60,
+            "aceite_neutro": 60,
+            "sal": 5,
+            "jengibre": 20,
+            "ajo": 40,
+            "aji_triturado": 5,
+            "salsa_soja": 80,
+            "azucar_mascabo": 100,
+            "cebolla_verdeo": 100
+        }
+    },
+    "Pollo a la Mantequilla": {
+        "porciones": 10,
+        "ingredientes": {
+            "supremas": 1200,
+            "yogur_natural": 360,
+            "jugo_limon": 30,
+            "ajo": 40,
+            "jengibre": 40,
+            "garam_masala": 24,
+            "comino": 12,
+            "coriandro": 12,
+            "pimenton": 9,
+            "chile_polvo": 6,
+            "sal": 13,
+            "manteca": 120,
+            "aceite_neutro": 30,
+            "cebolla": 300,
+            "tomate_triturado": 1200,
+            "crema_leche": 480
+        }
+    }
+}

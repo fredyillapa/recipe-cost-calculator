@@ -8,5 +8,105 @@
         "precio": 11500,
         "cantidad": 1200,
         "unidad": "g"
+    },
+    "maicena": {
+        "precio": 1800,
+        "cantidad": 500,
+        "unidad": "g"
+    },
+    "aceite_neutro": {
+        "precio": 2400,
+        "cantidad": 900,
+        "unidad": "ml"
+    },
+    "sal": {
+        "precio": 900,
+        "cantidad": 500,
+        "unidad": "g"
+    },
+    "jengibre": {
+        "precio": 1200,
+        "cantidad": 100,
+        "unidad": "g"
+    },
+    "ajo": {
+        "precio": 1500,
+        "cantidad": 100,
+        "unidad": "g"
+    },
+    "aji_triturado": {
+        "precio": 1100,
+        "cantidad": 50,
+        "unidad": "g"
+    },
+    "salsa_soja": {
+        "precio": 2800,
+        "cantidad": 250,
+        "unidad": "ml"
+    },
+    "azucar_mascabo": {
+        "precio": 2200,
+        "cantidad": 500,
+        "unidad": "g"
+    },
+    "cebolla_verdeo": {
+        "precio": 1000,
+        "cantidad": 200,
+        "unidad": "g"
+    },
+    "yogur_natural": {
+        "precio": 3200,
+        "cantidad": 500,
+        "unidad": "ml"
+    },
+    "jugo_limon": {
+        "precio": 1500,
+        "cantidad": 500,
+        "unidad": "ml"
+    },
+    "garam_masala": {
+        "precio": 2600,
+        "cantidad": 50,
+        "unidad": "g"
+    },
+    "comino": {
+        "precio": 1200,
+        "cantidad": 50,
+        "unidad": "g"
+    },
+    "coriandro": {
+        "precio": 1300,
+        "cantidad": 50,
+        "unidad": "g"
+    },
+    "pimenton": {
+        "precio": 1400,
+        "cantidad": 50,
+        "unidad": "g"
+    },
+    "chile_polvo": {
+        "precio": 1300,
+        "cantidad": 50,
+        "unidad": "g"
+    },
+    "manteca": {
+        "precio": 3500,
+        "cantidad": 200,
+        "unidad": "g"
+    },
+    "cebolla": {
+        "precio": 1400,
+        "cantidad": 1000,
+        "unidad": "g"
+    },
+    "tomate_triturado": {
+        "precio": 1800,
+        "cantidad": 520,
+        "unidad": "g"
+    },
+    "crema_leche": {
+        "precio": 3600,
+        "cantidad": 350,
+        "unidad": "ml"
     }
 }
